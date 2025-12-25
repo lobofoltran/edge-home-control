@@ -1,0 +1,10 @@
+{
+    "camera_id": "front-door",
+    "watch_dir": "/data/snapshots/front",
+    "cooldown_seconds": 20,
+    "mqtt": {
+        "broker": "tcp://127.0.0.1:1883",
+        "username": "edge_user",
+        "password": "CHANGE_ME"
+    }
+}
